@@ -1,4 +1,4 @@
-# Abdelhameed Mohamed
+# Abdelhameed Mohamed Abdelhameed
 
 **Operations Manager | Supply Chain & Warehouse Management**
 
