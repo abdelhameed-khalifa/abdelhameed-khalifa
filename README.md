@@ -1,16 +1,18 @@
-## Hi there 👋
+# Abdelhameed Mohamed Abdelhameed Khalifa
 
-<!--
-**abdelhameed-khalifa/abdelhameed-khalifa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Operations Manager | Supply Chain & Warehouse Management**
 
-Here are some ideas to get you started:
+Operations and supply chain professional with 7+ years in remote oilfield and industrial site operations in Egypt: catering operations, warehouse and inventory management, procurement coordination, cost control and operational reporting.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- CV and certificates: https://abdelhameed-khalifa.github.io/
+- LinkedIn: https://www.linkedin.com/in/abdelhameed-mohamed-042301394
+- Based in Qena, Egypt · open to roles in Egypt and the Gulf
+
+## What I work on
+
+- Multi-service site operations: catering, housekeeping, warehouse and support services
+- Warehouse and inventory management: ABC classification, min-max reorder levels, stock reconciliation against Nama Soft ERP
+- Procurement coordination: requisitions, receiving, storage and stock rotation
+- Cost control and operational reporting in Advanced Excel, including Power Query
+
+This account hosts my CV site: https://github.com/abdelhameed-khalifa/abdelhameed-khalifa.github.io
