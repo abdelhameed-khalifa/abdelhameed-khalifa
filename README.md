@@ -1,4 +1,4 @@
-# Abdelhameed Mohamed Abdelhameed Khalifa
+# Abdelhameed Mohamed
 
 **Operations Manager | Supply Chain & Warehouse Management**
 
